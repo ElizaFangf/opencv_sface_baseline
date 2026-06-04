@@ -5,6 +5,9 @@ __pycache__/
 
 models/*.onnx
 
+dataset/
+celeba_100_identities_3reg_3test/
+
 outputs/results/*
 outputs/metrics/*
 outputs/gallery_sface.pkl
