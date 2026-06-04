@@ -1,0 +1,125 @@
+{
+  "version": "4.0.0-beta.7",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "p12",
+      "score": 0.9042483568191528,
+      "points": [
+        [
+          185.0,
+          70.0
+        ],
+        [
+          453.0,
+          70.0
+        ],
+        [
+          453.0,
+          398.0
+        ],
+        [
+          185.0,
+          398.0
+        ]
+      ],
+      "group_id": 0,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_eye",
+      "score": null,
+      "points": [
+        [
+          254.0,
+          185.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_eye",
+      "score": null,
+      "points": [
+        [
+          376.0,
+          185.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "nost_tip",
+      "score": null,
+      "points": [
+        [
+          314.0,
+          255.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          262.0,
+          311.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          365.0,
+          311.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "p12_t01.jpg",
+  "imageData": null,
+  "imageHeight": 422,
+  "imageWidth": 708
+}

@@ -1,0 +1,467 @@
+{
+  "version": "4.0.0-beta.7",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "p17",
+      "score": 0.8649364709854126,
+      "points": [
+        [
+          725.0,
+          72.0
+        ],
+        [
+          965.0,
+          72.0
+        ],
+        [
+          965.0,
+          425.0
+        ],
+        [
+          725.0,
+          425.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_eye",
+      "score": null,
+      "points": [
+        [
+          753.0,
+          220.0
+        ]
+      ],
+      "group_id": 1,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_eye",
+      "score": null,
+      "points": [
+        [
+          850.0,
+          194.0
+        ]
+      ],
+      "group_id": 1,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "nost_tip",
+      "score": null,
+      "points": [
+        [
+          787.0,
+          279.0
+        ]
+      ],
+      "group_id": 1,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          779.0,
+          319.0
+        ]
+      ],
+      "group_id": 1,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          892.0,
+          294.0
+        ]
+      ],
+      "group_id": 1,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "unknown",
+      "score": 0.8668137192726135,
+      "points": [
+        [
+          938.0,
+          245.0
+        ],
+        [
+          1179.0,
+          245.0
+        ],
+        [
+          1179.0,
+          709.0
+        ],
+        [
+          938.0,
+          709.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_eye",
+      "score": null,
+      "points": [
+        [
+          979.0,
+          444.0
+        ]
+      ],
+      "group_id": 2,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_eye",
+      "score": null,
+      "points": [
+        [
+          1105.0,
+          410.0
+        ]
+      ],
+      "group_id": 2,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "nost_tip",
+      "score": null,
+      "points": [
+        [
+          1023.0,
+          522.0
+        ]
+      ],
+      "group_id": 2,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          1014.0,
+          582.0
+        ]
+      ],
+      "group_id": 2,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          1145.0,
+          552.0
+        ]
+      ],
+      "group_id": 2,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "unknown",
+      "score": 0.8905134201049805,
+      "points": [
+        [
+          418.0,
+          168.0
+        ],
+        [
+          618.0,
+          168.0
+        ],
+        [
+          618.0,
+          440.0
+        ],
+        [
+          418.0,
+          440.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_eye",
+      "score": null,
+      "points": [
+        [
+          484.0,
+          262.0
+        ]
+      ],
+      "group_id": 3,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_eye",
+      "score": null,
+      "points": [
+        [
+          573.0,
+          281.0
+        ]
+      ],
+      "group_id": 3,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "nost_tip",
+      "score": null,
+      "points": [
+        [
+          522.0,
+          331.0
+        ]
+      ],
+      "group_id": 3,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          465.0,
+          349.0
+        ]
+      ],
+      "group_id": 3,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          553.0,
+          367.0
+        ]
+      ],
+      "group_id": 3,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "unknown",
+      "score": 0.8924708366394043,
+      "points": [
+        [
+          82.0,
+          280.0
+        ],
+        [
+          313.0,
+          280.0
+        ],
+        [
+          313.0,
+          617.0
+        ],
+        [
+          82.0,
+          617.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_eye",
+      "score": null,
+      "points": [
+        [
+          162.0,
+          412.0
+        ]
+      ],
+      "group_id": 4,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_eye",
+      "score": null,
+      "points": [
+        [
+          268.0,
+          410.0
+        ]
+      ],
+      "group_id": 4,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "nost_tip",
+      "score": null,
+      "points": [
+        [
+          227.0,
+          476.0
+        ]
+      ],
+      "group_id": 4,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "left_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          163.0,
+          521.0
+        ]
+      ],
+      "group_id": 4,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "right_mouth_corner",
+      "score": null,
+      "points": [
+        [
+          266.0,
+          520.0
+        ]
+      ],
+      "group_id": 4,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "p17_t03.jpg",
+  "imageData": null,
+  "imageHeight": 1146,
+  "imageWidth": 1179
+}

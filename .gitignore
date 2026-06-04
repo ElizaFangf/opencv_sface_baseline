@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+
+models/*.onnx
+
+outputs/results/*
+outputs/metrics/*
+outputs/gallery_sface.pkl
+!outputs/results/.gitkeep
+!outputs/metrics/.gitkeep
+
+.DS_Store
+Thumbs.db
+*.log
